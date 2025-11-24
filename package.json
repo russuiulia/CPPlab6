@@ -1,0 +1,13 @@
+{
+  "name": "lab6-cucumber",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "cucumber-js --require ./features/step_definitions --require ./features/support --require-module @babel/register",
+    "test:chrome": "node ./run-chrome.js"
+  },
+  "dependencies": {
+    "@babel/register": "^7.0.0",
+    "@cucumber/cucumber": "^9.0.0",
+    "selenium-webdriver": "^4.12.0"
+  }
+}
